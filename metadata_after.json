@@ -1,0 +1,54 @@
+[
+    {
+        "file": "1-s2.0-S0164121224003443-main.pdf",
+        "metadata": {
+            "Producer": "PyPDF2",
+            "Title": "Adoption of low-code and no-code development: A systematic literature review and future research agenda",
+            "Author": "Matthew Oladeji Ajimati, Noel Carroll, Mary Maher",
+            "Subject": "Journal of Systems and Software",
+            "Keywords": "10.1016/j.jss.2024.112300",
+            "Creator": "Thesis Metadata Script (Crossref)",
+            "CreationDate": "D:20250101000000Z",
+            "Year": "2025"
+        }
+    },
+    {
+        "file": "emerging-trends-a-gentle-introduction-to-rag.pdf",
+        "metadata": {
+            "Producer": "PyPDF2",
+            "Title": "Emerging trends: a gentle introduction to RAG",
+            "Author": "Kenneth Ward Church, Jiameng Sun, Richard Yue, Peter Vickers, Walid Saba, Raman Chandrasekar",
+            "Subject": "Natural Language Engineering",
+            "Keywords": "10.1017/s1351324924000044",
+            "Creator": "Thesis Metadata Script (Crossref)",
+            "CreationDate": "D:20240101000000Z",
+            "Year": "2024"
+        }
+    },
+    {
+        "file": "MMLLM_MAS_rev.pdf",
+        "metadata": {
+            "Producer": "PyPDF2",
+            "Title": "Beyond Text: Implementing Multimodal Large Language Model-Powered Multi-Agent Systems Using a No-Code Platform",
+            "Author": "Cheonsu Jeong",
+            "Subject": "Journal of Intelligence and Information Systems",
+            "Keywords": "10.13088/jiis.2025.31.1.191",
+            "Creator": "Thesis Metadata Script (Crossref)",
+            "CreationDate": "D:20250101000000Z",
+            "Year": "2025"
+        }
+    },
+    {
+        "file": "S1068798X22110193.pdf",
+        "metadata": {
+            "Producer": "PyPDF2",
+            "Title": "Digital Transformation of Enterprises Using a Low-Code Platform",
+            "Author": "A. V. Ostroukh, N. G. Kuftinova, V. V. Gaevskii, N. A. Filippova, E. V. Subachev",
+            "Subject": "Russian Engineering Research",
+            "Keywords": "10.3103/s1068798x22110193",
+            "Creator": "Thesis Metadata Script (Crossref)",
+            "CreationDate": "D:20220101000000Z",
+            "Year": "2022"
+        }
+    }
+]

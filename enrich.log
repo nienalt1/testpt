@@ -1,0 +1,34 @@
+2025-11-05 16:04:50,492 INFO: Processing: emerging-trends-a-gentle-introduction-to-rag.pdf
+2025-11-05 16:04:50,530 DEBUG: Starting new HTTPS connection (1): api.crossref.org:443
+2025-11-05 16:04:51,870 DEBUG: https://api.crossref.org:443 "GET /works/10.1017/s1351324924000044 HTTP/1.1" 200 4090
+2025-11-05 16:04:51,873 INFO: Metadata OK for emerging-trends-a-gentle-introduction-to-rag.pdf (DOI: 10.1017/s1351324924000044)
+2025-11-05 16:04:51,880 INFO: Saved results to metadata_crossref.json
+2025-11-05 16:04:51,880 INFO: Done. See enrich.log for logs.
+2025-11-05 16:05:25,884 INFO: Processing: emerging-trends-a-gentle-introduction-to-rag.pdf
+2025-11-05 16:05:25,914 DEBUG: Starting new HTTPS connection (1): api.crossref.org:443
+2025-11-05 16:05:26,912 DEBUG: https://api.crossref.org:443 "GET /works/10.1017/s1351324924000044 HTTP/1.1" 200 4090
+2025-11-05 16:05:26,914 INFO: Metadata OK for emerging-trends-a-gentle-introduction-to-rag.pdf (DOI: 10.1017/s1351324924000044)
+2025-11-05 16:05:26,922 INFO: Saved results to metadata_crossref.json
+2025-11-05 16:05:26,922 INFO: Done. See enrich.log for logs.
+2025-11-05 16:06:53,460 INFO: Processing: 1-s2.0-S0164121224003443-main.pdf
+2025-11-05 16:06:53,600 DEBUG: Starting new HTTPS connection (1): api.crossref.org:443
+2025-11-05 16:06:55,048 DEBUG: https://api.crossref.org:443 "GET /works/10.1016/j.jss.2024.112300 HTTP/1.1" 200 9452
+2025-11-05 16:06:55,050 INFO: Metadata OK for 1-s2.0-S0164121224003443-main.pdf (DOI: 10.1016/j.jss.2024.112300)
+2025-11-05 16:06:55,050 INFO: Processing: 2501.00750v2.pdf
+2025-11-05 16:06:55,142 WARNING: DOI not found in 2501.00750v2.pdf
+2025-11-05 16:06:55,142 INFO: Processing: emerging-trends-a-gentle-introduction-to-rag.pdf
+2025-11-05 16:06:55,167 DEBUG: Starting new HTTPS connection (1): api.crossref.org:443
+2025-11-05 16:06:56,339 DEBUG: https://api.crossref.org:443 "GET /works/10.1017/s1351324924000044 HTTP/1.1" 200 4090
+2025-11-05 16:06:56,340 INFO: Metadata OK for emerging-trends-a-gentle-introduction-to-rag.pdf (DOI: 10.1017/s1351324924000044)
+2025-11-05 16:06:56,341 INFO: Processing: FACTS_About_Building_Retrieval_Augmented_Generatio.pdf
+2025-11-05 16:06:56,380 WARNING: DOI not found in FACTS_About_Building_Retrieval_Augmented_Generatio.pdf
+2025-11-05 16:06:56,380 INFO: Processing: MMLLM_MAS_rev.pdf
+2025-11-05 16:06:56,558 DEBUG: Starting new HTTPS connection (1): api.crossref.org:443
+2025-11-05 16:06:57,550 DEBUG: https://api.crossref.org:443 "GET /works/10.13088/jiis.2025.31.1.191 HTTP/1.1" 200 903
+2025-11-05 16:06:57,551 INFO: Metadata OK for MMLLM_MAS_rev.pdf (DOI: 10.13088/jiis.2025.31.1.191)
+2025-11-05 16:06:57,552 INFO: Processing: S1068798X22110193.pdf
+2025-11-05 16:06:57,590 DEBUG: Starting new HTTPS connection (1): api.crossref.org:443
+2025-11-05 16:06:58,687 DEBUG: https://api.crossref.org:443 "GET /works/10.3103/s1068798x22110193 HTTP/1.1" 200 2871
+2025-11-05 16:06:58,689 INFO: Metadata OK for S1068798X22110193.pdf (DOI: 10.3103/s1068798x22110193)
+2025-11-05 16:06:58,700 INFO: Saved results to metadata_crossref.json
+2025-11-05 16:06:58,700 INFO: Done. See enrich.log for logs.

@@ -1,0 +1,121 @@
+[
+  {
+    "pdf_file": "pdfs\\1-s2.0-S0164121224003443-main.pdf",
+    "status": "ok",
+    "error": null,
+    "num_pages": 25,
+    "extracted_doi": "10.1016/j.jss.2024.112300",
+    "metadata": {
+      "DOI": "10.1016/j.jss.2024.112300",
+      "title": "Adoption of low-code and no-code development: A systematic literature review and future research agenda",
+      "authors": [
+        "Matthew Oladeji Ajimati",
+        "Noel Carroll",
+        "Mary Maher"
+      ],
+      "publicationYear": 2025,
+      "journal": "Journal of Systems and Software",
+      "publisher": "Elsevier BV",
+      "volume": "222",
+      "issue": null,
+      "pages": "112300",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1016/j.jss.2024.112300",
+      "abstract": ""
+    }
+  },
+  {
+    "pdf_file": "pdfs\\2501.00750v2.pdf",
+    "status": "no_doi",
+    "error": "DOI not found in first pages.",
+    "num_pages": 22,
+    "extracted_doi": null,
+    "metadata": null
+  },
+  {
+    "pdf_file": "pdfs\\emerging-trends-a-gentle-introduction-to-rag.pdf",
+    "status": "ok",
+    "error": null,
+    "num_pages": 12,
+    "extracted_doi": "10.1017/s1351324924000044",
+    "metadata": {
+      "DOI": "10.1017/s1351324924000044",
+      "title": "Emerging trends: a gentle introduction to RAG",
+      "authors": [
+        "Kenneth Ward Church",
+        "Jiameng Sun",
+        "Richard Yue",
+        "Peter Vickers",
+        "Walid Saba",
+        "Raman Chandrasekar"
+      ],
+      "publicationYear": 2024,
+      "journal": "Natural Language Engineering",
+      "publisher": "Cambridge University Press (CUP)",
+      "volume": "30",
+      "issue": "4",
+      "pages": "870-881",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1017/s1351324924000044",
+      "abstract": "<jats:title>Abstract</jats:title>\n\t  <jats:p>Retrieval-augmented generation (RAG) adds a simple but powerful feature to chatbots, the ability to upload files just-in-time. Chatbots are trained on large quantities of public data. The ability to upload files just-in-time makes it possible to reduce hallucinations by filling in gaps in the knowledge base that go beyond the public training data such as private data and recent events. For example, in a customer service scenario, with RAG, we can upload your private bill and then the bot can discuss questions about your bill as opposed to generic FAQ questions about bills in general. This tutorial will show how to upload files and generate responses to prompts; see <jats:uri xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"https://github.com/kwchurch/RAG\">https://github.com/kwchurch/RAG</jats:uri> for multiple solutions based on tools from OpenAI, LangChain, HuggingFace transformers and VecML.</jats:p>"
+    }
+  },
+  {
+    "pdf_file": "pdfs\\FACTS_About_Building_Retrieval_Augmented_Generatio.pdf",
+    "status": "no_doi",
+    "error": "DOI not found in first pages.",
+    "num_pages": 8,
+    "extracted_doi": null,
+    "metadata": null
+  },
+  {
+    "pdf_file": "pdfs\\MMLLM_MAS_rev.pdf",
+    "status": "ok",
+    "error": null,
+    "num_pages": 42,
+    "extracted_doi": "10.13088/jiis.2025.31.1.191",
+    "metadata": {
+      "DOI": "10.13088/jiis.2025.31.1.191",
+      "title": "Beyond Text: Implementing Multimodal Large Language Model-Powered Multi-Agent Systems Using a No-Code Platform",
+      "authors": [
+        "Cheonsu Jeong"
+      ],
+      "publicationYear": 2025,
+      "journal": "Journal of Intelligence and Information Systems",
+      "publisher": "Korea Intelligent Information System Society",
+      "volume": "31",
+      "issue": "1",
+      "pages": "191-231",
+      "type": "journal-article",
+      "url": "https://doi.org/10.13088/jiis.2025.31.1.191",
+      "abstract": ""
+    }
+  },
+  {
+    "pdf_file": "pdfs\\S1068798X22110193.pdf",
+    "status": "ok",
+    "error": null,
+    "num_pages": 4,
+    "extracted_doi": "10.3103/s1068798x22110193",
+    "metadata": {
+      "DOI": "10.3103/s1068798x22110193",
+      "title": "Digital Transformation of Enterprises Using a Low-Code Platform",
+      "authors": [
+        "A. V. Ostroukh",
+        "N. G. Kuftinova",
+        "V. V. Gaevskii",
+        "N. A. Filippova",
+        "E. V. Subachev"
+      ],
+      "publicationYear": 2022,
+      "journal": "Russian Engineering Research",
+      "publisher": "Allerton Press",
+      "volume": "42",
+      "issue": "11",
+      "pages": "1203-1206",
+      "type": "journal-article",
+      "url": "https://doi.org/10.3103/s1068798x22110193",
+      "abstract": ""
+    }
+  }
+]
